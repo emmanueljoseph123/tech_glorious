@@ -17,10 +17,12 @@ class HomePageState extends State<HomePage> {
   @override
   void initState() {
     super.initState();
-    _controller = VideoPlayerController.asset('assets/glove.mp4')
+    _controller = VideoPlayerController.asset('assets/video.mp4')
       ..initialize().then((_) {
         // Ensure the first frame is shown after the video is initialized, even before the play button has been pressed.
-        setState(() {});
+        setState(() {
+          print('video');
+        });
       });
     _controller.play();
     _controller.setLooping(true);
@@ -36,7 +38,7 @@ class HomePageState extends State<HomePage> {
                   SizedBox(
                     height: MediaQuery.of(context).size.height / 3,
                     child: Image.asset(
-                      'assets/3d.jpg',
+                      'assets/tech glorious.png',
                       height: MediaQuery.of(context).size.height / 3,
                       width: double.infinity,
                       fit: BoxFit.cover,
@@ -62,12 +64,23 @@ class HomePageState extends State<HomePage> {
                                   mainAxisAlignment: MainAxisAlignment.center,
                                   children: [
                                     Text(
-                                      'Specialist Manufacturers Of Medical Disposable Gloves',
+                                      'Transforming Ideas Into Beautiful Experiences',
                                       style: GoogleFonts.openSans(
                                           fontSize: 20,
                                           fontWeight: FontWeight.bold,
                                           color: Colors.white),
                                       textAlign: TextAlign.center,
+                                    ),
+                                    SizedBox(height: 10,),
+                                    ElevatedButton(
+                                      onPressed: () {
+                                        Navigator.push(
+                                          context,
+                                          MaterialPageRoute(builder: (context) => HomeView()),
+                                        );
+                                      },
+                                      child: Text('Discover More'),
+                                      style: ElevatedButton.styleFrom(shape: StadiumBorder()),
                                     ),
                                   ],
                                 ),
@@ -87,26 +100,11 @@ class HomePageState extends State<HomePage> {
                       alignment: Alignment.center,
                       children: [
                         Image.asset(
-                          'assets/home_image.jpg',
+                          'assets/tech company.png',
                           height: MediaQuery.of(context).size.height / 3,
                           width: double.infinity,
                           fit: BoxFit.cover,
                         ),
-                        Column(
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          children: [
-                            ElevatedButton(
-                              onPressed: () {
-                                Navigator.push(
-                                  context,
-                                  MaterialPageRoute(builder: (context) => HomeView()),
-                                );
-                              },
-                              child: Text('Discover More'),
-                              style: ElevatedButton.styleFrom(shape: StadiumBorder()),
-                            ),
-                          ],
-                        )
                       ],
                     ),
                   ),

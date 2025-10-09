@@ -27,20 +27,20 @@ class _SplashScreenState extends State<SplashScreen> {
           mainAxisAlignment: MainAxisAlignment.center,
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            Image.asset('assets/amazing_logo.png', height: 100, width: 100,),
+            Image.asset('assets/tech logo.png', height: 250, width: 250,),
             SizedBox(height: 20,),
-            Text(
-                            'AMAZING GLOVES',
-                            style: GoogleFonts.quicksand(
-                              textStyle: Theme.of(context)
-                                  .textTheme
-                                  .headlineLarge!
-                                  .copyWith(
-                                    fontWeight: FontWeight.bold,
-                                    fontSize: 24.0,
-                                  ),
-                            ),
-                          ),
+            // Text(
+            //                 'TECH GLORIOUS',
+            //                 style: GoogleFonts.quicksand(
+            //                   textStyle: Theme.of(context)
+            //                       .textTheme
+            //                       .headlineLarge!
+            //                       .copyWith(
+            //                         fontWeight: FontWeight.bold,
+            //                         fontSize: 24.0,
+            //                       ),
+            //                 ),
+            //               ),
           ],
         ),
       ),

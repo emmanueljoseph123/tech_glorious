@@ -32,14 +32,14 @@ class _HomeViewState extends State<HomeView> {
                           height: MediaQuery.of(context).size.height * 0.1,
                         ),
                         Image.asset(
-                          "assets/amazing_logo.png",
+                          "assets/tech logo.png",
                           height: 125.0,
                           width: 125.0,
                         ),
                         Padding(
                           padding: const EdgeInsets.all(8.0),
                           child: Text(
-                            'AMAZING GLOVES',
+                            'TECH GLORIOUS',
                             style: GoogleFonts.quicksand(
                               textStyle: Theme.of(context)
                                   .textTheme
@@ -54,7 +54,7 @@ class _HomeViewState extends State<HomeView> {
                         Padding(
                           padding: const EdgeInsets.all(8.0),
                           child: Text(
-                            "Gloves Available In Natural Rubber Latex.",
+                            "Innovating Today for a Smarter Tomorrow.",
                             textAlign: TextAlign.center,
                             style: Theme.of(context).textTheme.headlineMedium,
                           ),
@@ -67,7 +67,7 @@ class _HomeViewState extends State<HomeView> {
                             right: 20.0,
                           ),
                           child: Text(
-                            "Amazing rubber products are specialist manufacturers and distributors of a wide range of high quality, high performance medical disposable gloves available in Natural Rubber Latex. With the support of expert professionals we rely on our advanced manufacturing unit to produce high quality Medical Disposable Latex Gloves.",
+                            "At Tech Glorious, we believe technology is more than just code — it’s the foundation of progress. We are a team of passionate innovators, developers, and designers dedicated to creating digital solutions that transform ideas into impactful realities. From mobile apps to enterprise systems, we help businesses harness the power of technology to grow, adapt, and lead in a fast-evolving digital world.",
                             textAlign: TextAlign.center,
                             style:
                                 Theme.of(context).textTheme.bodyMedium!.copyWith(
@@ -93,7 +93,7 @@ class _HomeViewState extends State<HomeView> {
                     Padding(
                       padding: const EdgeInsets.all(8.0),
                       child: Text(
-                        'Medical Disposable Latex Gloves',
+                        '“Turning Code into Impact.',
                         style: GoogleFonts.quicksand(
                           textStyle:
                               Theme.of(context).textTheme.headlineLarge!.copyWith(
@@ -106,7 +106,7 @@ class _HomeViewState extends State<HomeView> {
                     Padding(
                       padding: const EdgeInsets.all(8.0),
                       child: Text(
-                        "GLOVES AVAILABLE IN NATURAL RUBBER LATEX",
+                        "Building Digital Solutions that Drive Success.",
                         textAlign: TextAlign.center,
                         style: Theme.of(context)
                             .textTheme
@@ -138,7 +138,7 @@ class _HomeViewState extends State<HomeView> {
                           //   size: 16.0,
                           // ),
                           Text(
-                            " amazinggloves",
+                            " techglorious",
 //                            style: Theme.of(context).textTheme.headlineLarge,
                           ),
                         ],
@@ -203,7 +203,7 @@ class _HomeViewState extends State<HomeView> {
                   Padding(
                     padding: const EdgeInsets.all(8.0),
                     child: Text(
-                      "Latex Surgical Gloves",
+                      "Our Services",
                       style: Theme.of(context).textTheme.headlineMedium!.copyWith(
                           fontSize: 30,
                           fontWeight: FontWeight.bold,
@@ -213,7 +213,7 @@ class _HomeViewState extends State<HomeView> {
                   Padding(
                     padding: const EdgeInsets.all(8.0),
                     child: Text(
-                      "Surgical gloves are disposable gloves that are used during medical operations to prevent any kind of contamination between the physician or surgeon and the patient.",
+                      "Our vision is to empower people and businesses through intelligent technology. We aim to bridge the gap between innovation and accessibility, ensuring every client has the tools to stay ahead in the digital era. We don’t just follow trends — we create them by anticipating tomorrow’s challenges today.",
                       style: Theme.of(context).textTheme.bodyMedium!.copyWith(
                             fontSize: 18.0,
                             height: 1.8,
@@ -228,7 +228,7 @@ class _HomeViewState extends State<HomeView> {
           Padding(
             padding: const EdgeInsets.all(8.0),
             child: Image.asset(
-              'assets/surgical_gloves.png',
+              'assets/robort.jpg',
               fit: BoxFit.contain,
               height: MediaQuery.of(context).size.height * 0.6,
               width: double.infinity,
@@ -257,7 +257,7 @@ class _HomeViewState extends State<HomeView> {
                 Padding(
                   padding: const EdgeInsets.all(8.0),
                   child: Text(
-                    "Nitrile Examination Gloves",
+                    "Why Choose Us",
                     style: Theme.of(context).textTheme.headlineMedium!.copyWith(
                         fontSize: 30,
                         fontWeight: FontWeight.bold,
@@ -267,7 +267,7 @@ class _HomeViewState extends State<HomeView> {
                 Padding(
                   padding: const EdgeInsets.all(8.0),
                   child: Text(
-                    "Features: Soft Textured fingertips Comfortable and lightweight design Latex Free gloves with highest chemical and puncture resistance",
+                    "We combine creativity, technical expertise, and industry insight to deliver solutions that make a difference. Our team works collaboratively with each client, ensuring transparency, precision, and measurable outcomes at every stage. With a strong focus on quality and long-term partnership, we turn technology into a growth engine for your business.",
                     style: Theme.of(context).textTheme.bodyMedium!.copyWith(
                           fontSize: 18.0,
                           height: 1.8,
@@ -281,7 +281,7 @@ class _HomeViewState extends State<HomeView> {
         ),
         Padding(
           padding: const EdgeInsets.all(8.0),
-          child: Image.asset('assets/nitrile_examination.png',
+          child: Image.asset('assets/laptop.jpg',
               fit: BoxFit.contain,
               height: MediaQuery.of(context).size.height * 0.6,
               width: double.infinity),
@@ -310,7 +310,7 @@ class _HomeViewState extends State<HomeView> {
                   Padding(
                     padding: const EdgeInsets.all(8.0),
                     child: Text(
-                      "Latex Examination Gloves",
+                      "Contact / Get in Touch",
                       style: Theme.of(context).textTheme.headlineMedium!.copyWith(
                           fontSize: 30,
                           fontWeight: FontWeight.bold,
@@ -320,7 +320,7 @@ class _HomeViewState extends State<HomeView> {
                   Padding(
                     padding: const EdgeInsets.all(8.0),
                     child: Text(
-                      "Amazing Latex Examination gloves are manufactured from premium quality, natural rubber latex and are pre-powdered with low protein absorbable using powder USP.",
+                      "Ready to take your digital journey forward? Let’s build something extraordinary together. Reach out to us for a free consultation and discover how our technology solutions can help you innovate, automate, and accelerate your success.",
                       style: Theme.of(context).textTheme.bodySmall!.copyWith(
                             fontSize: 18.0,
                             height: 1.8,
@@ -335,7 +335,7 @@ class _HomeViewState extends State<HomeView> {
           Padding(
             padding: const EdgeInsets.all(8.0),
             child: Image.asset(
-              'assets/latex_examination.png',
+              'assets/working.jpg',
               fit: BoxFit.contain,
               height: MediaQuery.of(context).size.height * 0.4,
               width: double.infinity,
@@ -368,7 +368,7 @@ class _HomeViewState extends State<HomeView> {
                         Padding(
                           padding: const EdgeInsets.all(8.0),
                           child: Text(
-                            "Quality Procedures Are Strictly Followed",
+                            "Empowering Businesses Through Technology.",
                             style: Theme.of(context)
                                 .textTheme
                                 .headlineMedium!
@@ -381,7 +381,7 @@ class _HomeViewState extends State<HomeView> {
                         Padding(
                           padding: const EdgeInsets.all(8.0),
                           child: Text(
-                            "Our company is located at Plot No: 43A, Rubber Park, Irapuram, Perumbavoor, Ernakulam, Kerala, India. The Quality procedures are strictly followed at our firm.",
+                            "Building Digital Solutions that Drive Success.",
                             style:
                                 Theme.of(context).textTheme.bodySmall!.copyWith(
                                       fontSize: 18.0,
